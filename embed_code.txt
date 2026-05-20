@@ -1,0 +1,9 @@
+Video URL:
+https://toradora728.github.io/player/?list=https://raw.githubusercontent.com/toradora728/d8c9df0aed307af0/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://toradora728.github.io/player/?list=https://raw.githubusercontent.com/toradora728/d8c9df0aed307af0/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Signs/Songs (FFF/Astral)): https://user-images.dizzyhost.tech/subtitles/1bd32f0a155b9238815a41965797bdf1.ass
+  - eng (Full Subtitles (FFF/Astral)): https://user-images.dizzyhost.tech/subtitles/8d6e5c0b4c28c906c0433400ec834c75.ass
